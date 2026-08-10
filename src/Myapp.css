@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+}
+
+.weather-app {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.weather-card {
+  width: 400px;
+  min-height: 520px;
+
+  padding: 35px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.3);
+
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+
+  text-align: center;
+
+  color: white;
+}
+
+
+/* HEADING */
+
+.weather-card h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+
+/* SEARCH */
+
+.search-box {
+  display: flex;
+
+  width: 100%;
+
+  margin-bottom: 35px;
+}
+
+.search-box input {
+  flex: 1;
+
+  height: 48px;
+
+  border: none;
+  outline: none;
+
+  padding: 0 18px;
+
+  font-size: 16px;
+
+  border-radius: 25px 0 0 25px;
+}
+
+.search-box button {
+  width: 55px;
+
+  border: none;
+
+  border-radius: 0 25px 25px 0;
+
+  background: white;
+
+  color: #5275d8;
+
+  font-size: 19px;
+
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #5275d8;
+  color: white;
+}
+
+
+/* CITY */
+
+.city {
+  font-size: 30px;
+
+  font-weight: bold;
+
+  margin-top: 10px;
+}
+
+
+/* ICON */
+
+.weather-icon {
+  font-size: 75px;
+
+  margin: 20px 0;
+
+  color: white;
+}
+
+
+/* TEMPERATURE */
+
+.temperature {
+  font-size: 55px;
+
+  font-weight: bold;
+
+  margin-bottom: 10px;
+}
+
+
+/* CONDITION */
+
+.condition {
+  font-size: 20px;
+
+  text-transform: capitalize;
+
+  margin-bottom: 30px;
+}
+
+
+/* EXTRA INFORMATION */
+
+.weather-info {
+  display: flex;
+
+  justify-content: space-between;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.5);
+
+  padding-top: 25px;
+
+  margin-top: 25px;
+}
+
+.info-box {
+  width: 33%;
+}
+
+.info-box p:first-child {
+  font-size: 13px;
+
+  margin-bottom: 8px;
+
+  opacity: 0.8;
+}
+
+.info-box p:last-child {
+  font-size: 16px;
+
+  font-weight: bold;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+  .weather-card {
+    width: 90%;
+    padding: 25px;
+  }
+
+}
